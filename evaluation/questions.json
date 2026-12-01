@@ -1,0 +1,104 @@
+[
+  {
+    "question": "What are the credits for Machine Learning?",
+    "source": "sample_syllabus.pdf",
+    "page": 1,
+    "reference_answer": "Machine Learning has 4 credits.",
+    "keywords": [
+      "4"
+    ]
+  },
+  {
+    "question": "Which topics are covered in the regression unit?",
+    "source": "sample_syllabus.pdf",
+    "page": 1,
+    "reference_answer": "Linear regression, logistic regression, gradient descent and regularization.",
+    "keywords": [
+      "linear regression",
+      "logistic regression",
+      "gradient descent",
+      "regularization"
+    ]
+  },
+  {
+    "question": "Which clustering algorithms are taught?",
+    "source": "sample_syllabus.pdf",
+    "page": 1,
+    "reference_answer": "K-means, hierarchical clustering and DBSCAN.",
+    "keywords": [
+      "k-means",
+      "hierarchical",
+      "dbscan"
+    ]
+  },
+  {
+    "question": "What is covered under transactions in DBMS?",
+    "source": "sample_syllabus.pdf",
+    "page": 2,
+    "reference_answer": "ACID properties, concurrency control and locking.",
+    "keywords": [
+      "acid",
+      "concurrency",
+      "locking"
+    ]
+  },
+  {
+    "question": "Which normal forms are in the database syllabus?",
+    "source": "sample_syllabus.pdf",
+    "page": 2,
+    "reference_answer": "First normal form to Boyce-Codd normal form.",
+    "keywords": [
+      "first normal form",
+      "boyce-codd"
+    ]
+  },
+  {
+    "question": "What topics are in the indexing unit?",
+    "source": "sample_syllabus.pdf",
+    "page": 2,
+    "reference_answer": "B+ trees, hashing and query optimization.",
+    "keywords": [
+      "b+ trees",
+      "hashing",
+      "query optimization"
+    ]
+  },
+  {
+    "question": "How many marks is the end semester exam?",
+    "source": "sample_syllabus.pdf",
+    "page": 3,
+    "reference_answer": "The end semester examination carries 60 marks.",
+    "keywords": [
+      "60"
+    ]
+  },
+  {
+    "question": "What attendance is needed to write the exam?",
+    "source": "sample_syllabus.pdf",
+    "page": 3,
+    "reference_answer": "A minimum of 75 percent attendance.",
+    "keywords": [
+      "75"
+    ]
+  },
+  {
+    "question": "What is the minimum mark to pass a course?",
+    "source": "sample_syllabus.pdf",
+    "page": 3,
+    "reference_answer": "At least 50 marks in total.",
+    "keywords": [
+      "50"
+    ]
+  },
+  {
+    "question": "List the machine learning lab experiments.",
+    "source": "sample_syllabus.pdf",
+    "page": 3,
+    "reference_answer": "Linear regression, decision tree classifier and K-means clustering.",
+    "keywords": [
+      "linear regression",
+      "decision tree",
+      "k-means"
+    ]
+  }
+]
